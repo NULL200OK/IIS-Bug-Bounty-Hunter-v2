@@ -27,35 +27,49 @@ A comprehensive security assessment tool for finding vulnerabilities in Microsof
 - **Modular Scanning** – Run only specific phases (recon, ssl, fingerprint, tilde, fuzz, vulns).
 - **Multi-format Reporting** – Saves results in JSON, TXT, and a beautiful HTML report.
 
-- ## 📦 Installation
+## 📦 Installation
 
 1. **Clone the repository**
-   ```bash
-   git clone https://github.com/NULL200OK/IIS-Bug-Bounty-Hunter-v2.git
-   cd IIS-Bug-Bounty-Hunter-v2
-   pip install -r requirements.txt
+    ```sh
+      git clone https://github.com/NULL200OK/IIS-Bug-Bounty-Hunter-v2.git
+      cd IIS-Bug-Bounty-Hunter-v2
+      pip install -r requirements.txt
+    ```
 
- 2. **Make the script executable (optional)**
-   ```bash
-   chmod +x iis_bug_bounty_hunter_v2.py
-3.**Usage**
-  ```bash
-  python3 iis_bug_bounty_hunter_v2.py -u <TARGET_URL> [options]
+2. **Make the script executable (optional)**  
+    ```bash
+    chmod +x iis_bug_bounty_hunter_v2.py
+    ```
+
+3. **Usage**
+    ```bash
+    python3 iis_bug_bounty_hunter_v2.py -u <TARGET_URL> [options]
+    ```
+
 4. **Basic Example**
-   ```bash
-   python3 iis_bug_bounty_hunter_v2.py -u https://example.com
+    ```bash
+    python3 iis_bug_bounty_hunter_v2.py -u https://example.com
+    ```
+
 5. **Advanced Example**
-  ```bash
-  python3 iis_bug_bounty_hunter_v2.py -u https://example.com -t 50 --timeout 15 -o ./scan_results --wordlist my_words.txt --rate-limit 0.5 --modules recon,fingerprint,tilde,fuzz
+    ```bash
+    python3 iis_bug_bounty_hunter_v2.py -u https://example.com -t 50 --timeout 15 -o ./scan_results --wordlist my_words.txt --rate-limit 0.5 --modules recon,fingerprint,tilde,fuzz
+    ```
+
 6. **Scan with custom wordlist and rate limiting**
- ```bash
- python3 iis_bug_bounty_hunter_v2.py -u https://testsite.com --wordlist my_aspnet_words.txt --rate-limit 1
+    ```bash
+    python3 iis_bug_bounty_hunter_v2.py -u https://testsite.com --wordlist my_aspnet_words.txt --rate-limit 1
+    ```
+
 7. **Run only reconnaissance and fingerprinting**
- ```bash
-python3 iis_bug_bounty_hunter_v2.py -u https://testsite.com --modules recon,fingerprint
+    ```bash
+    python3 iis_bug_bounty_hunter_v2.py -u https://testsite.com --modules recon,fingerprint
+    ```
+
 8. **Full scan with high concurrency**
- ```bash
-python3 iis_bug_bounty_hunter_v2.py -u https://testsite.com -t 100 --timeout 5
+    ```bash
+    python3 iis_bug_bounty_hunter_v2.py -u https://testsite.com -t 100 --timeout 5
+    ```
 
 
 
